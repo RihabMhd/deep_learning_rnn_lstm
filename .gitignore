@@ -1,0 +1,10 @@
+# Saved models
+notebook/saved_models/*.pkl
+notebook/saved_models/*.keras
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
